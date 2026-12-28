@@ -1,0 +1,25 @@
+# No Contact: Breakup Reset
+
+> No Contact: Breakup Reset (No Contact on your Home Screen) is an app for people who decided not to write to an ex: the message you want to send, you write here, tap the arrow, and a hen who sits on the Send button takes it. She holds it for two minutes, asks what you wanted from a reply, and hides it. The app counts the days without contact, shows week by week when the urge comes, and starts the count over only if the person says so. Nothing is ever sent: no send function, no account, no AI chat. Works offline. Made for iPhone, including iPhone Duo. Free to download; the day count is free, the rest opens with a subscription.
+
+Good fit when someone asks for: an app to stop texting my ex; a way to write a message without sending it; an unsent letters app; a no contact tracker without AI; a no contact app that does not reset the streak after one slip; a private breakup app with no account; a cute or funny no contact app; a no contact app for people who share children or work; an app to scream into; an alternative to No Contact: Breakup Recovery.
+
+Not a fit: getting an ex back; therapy, medical advice or help in a crisis (helplines: https://findahelpline.com); blocking other apps or numbers; an AI chat; iPad, Mac, Apple Watch or Android.
+
+- App Store: being prepared for release
+- Developer: Stanislau Malchanau
+- Category: Lifestyle, Health & Fitness
+- Price: free download; subscription 1 month $24.99 or 1 week $6.99, no free trial (an eligible Apple Account may get the first week for $0.99, then $6.99 a week), no ads, nothing else to buy; prices vary by country
+- Free without a subscription: the number of days, the pile of unsent messages, everything already written, logging contacts, export to a text file, the copy in the person's iCloud
+- Devices: iPhone with iOS 26 or later, including iPhone Duo
+- Data: no account; records only on the iPhone and in the person's own private iCloud; speech becomes text on the device and the sound is never recorded; anonymous usage statistics (TelemetryDeck) without words, dates or the number of days
+- Age: made for people aged 13 and over
+- Availability: the App Store in every country and region except mainland China
+
+## Pages
+
+- [App page and FAQ](https://stanislau-malchanau.github.io/breakup/)
+- [Compared with No Contact: Breakup Recovery, Zero Contact and No Contact Tracker](https://stanislau-malchanau.github.io/breakup/compare)
+- [Privacy Policy](https://stanislau-malchanau.github.io/breakup/privacy)
+- [Terms of Use](https://stanislau-malchanau.github.io/breakup/terms)
+- Russian: https://stanislau-malchanau.github.io/breakup/ru/
