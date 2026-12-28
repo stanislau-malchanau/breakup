@@ -31,9 +31,9 @@ People in no contact after a breakup who keep opening the chat; people who wrote
 
 **Can I write a message to my ex without sending it?** Yes, that is what the app does. You type it in a usual message field and tap the arrow, but it goes to the hen on the Send button and not to a person. The app has no way to send anything to anyone and does not know who your ex is.
 
-**They wrote to me first. Does my no contact count reset?** No. "They wrote to me" and "A practical matter" are logged and leave the count alone. If you looked at their profile or sent something yourself, you choose: keep counting or start over. Both buttons are the same size, and nothing you did before is erased.
+**They wrote to me first. Does my no contact count reset?** No. "They wrote to me" and "Practical reply" are logged and leave the count alone. If you looked at their profile or sent something yourself, you choose: keep counting or start over. Both buttons are the same size, and nothing you did before is erased.
 
-**What about no contact when we have children or work together?** Log the answer as a practical matter and the days go on. The app does not block anyone and does not tell you to ignore what has to be answered.
+**What about no contact when we have children or work together?** Log the answer as "Practical reply" and the days go on. The app does not block anyone and does not tell you to ignore what has to be answered.
 
 **Is there an AI chatbot inside?** No. The hen's words are written in advance, and nothing you write goes to an AI service. Speech turns into text on the iPhone itself.
 
@@ -62,7 +62,7 @@ A question, a problem, a wrong charge or words that hurt? Write to **7tam.offici
 
 [Compared with other apps](compare) · [Privacy Policy](privacy) · [Terms of Use](terms)
 
-[Русский](ru/)
+[Deutsch](de/) · [Français](fr/) · [Español](es/) · [Português](pt/) · [Русский](ru/) · [日本語](ja/) · [한국어](ko/) · [简体中文](zh-hans/) · [繁體中文](zh-hant/) · [हिन्दी](hi/) · [বাংলা](bn/) · [العربية](ar/) · [اردو](ur/)
 
 <script type="application/ld+json">
 {
@@ -106,7 +106,7 @@ A question, a problem, a wrong charge or words that hurt? Write to **7tam.offici
       "name": "They wrote to me first. Does my no contact count reset?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. \"They wrote to me\" and \"A practical matter\" are logged and leave the count alone. If you looked at their profile or sent something yourself, you choose: keep counting or start over. Both buttons are the same size, and nothing you did before is erased."
+        "text": "No. \"They wrote to me\" and \"Practical reply\" are logged and leave the count alone. If you looked at their profile or sent something yourself, you choose: keep counting or start over. Both buttons are the same size, and nothing you did before is erased."
       }
     },
     {
@@ -114,7 +114,7 @@ A question, a problem, a wrong charge or words that hurt? Write to **7tam.offici
       "name": "What about no contact when we have children or work together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Log the answer as a practical matter and the days go on. The app does not block anyone and does not tell you to ignore what has to be answered."
+        "text": "Log the answer as \"Practical reply\" and the days go on. The app does not block anyone and does not tell you to ignore what has to be answered."
       }
     },
     {

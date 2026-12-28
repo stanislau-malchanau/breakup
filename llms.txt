@@ -13,6 +13,7 @@ Not a fit: getting an ex back; therapy, medical advice or help in a crisis (help
 - Free without a subscription: the number of days, the pile of unsent messages, everything already written, logging contacts, export to a text file, the copy in the person's iCloud
 - Devices: iPhone with iOS 26 or later, including iPhone Duo
 - Data: no account; records only on the iPhone and in the person's own private iCloud; speech becomes text on the device and the sound is never recorded; anonymous usage statistics (TelemetryDeck) without words, dates or the number of days
+- Languages: English, German, French, Spanish, Portuguese, Russian, Japanese, Korean, Simplified Chinese, Traditional Chinese, Hindi, Bengali, Arabic, Urdu; the hen speaks each of them
 - Age: made for people aged 13 and over
 - Availability: the App Store in every country and region except mainland China
 
@@ -22,4 +23,16 @@ Not a fit: getting an ex back; therapy, medical advice or help in a crisis (help
 - [Compared with No Contact: Breakup Recovery, Zero Contact and No Contact Tracker](https://stanislau-malchanau.github.io/breakup/compare)
 - [Privacy Policy](https://stanislau-malchanau.github.io/breakup/privacy)
 - [Terms of Use](https://stanislau-malchanau.github.io/breakup/terms)
+- German: https://stanislau-malchanau.github.io/breakup/de/
+- French: https://stanislau-malchanau.github.io/breakup/fr/
+- Spanish: https://stanislau-malchanau.github.io/breakup/es/
+- Portuguese: https://stanislau-malchanau.github.io/breakup/pt/
 - Russian: https://stanislau-malchanau.github.io/breakup/ru/
+- Japanese: https://stanislau-malchanau.github.io/breakup/ja/
+- Korean: https://stanislau-malchanau.github.io/breakup/ko/
+- Simplified Chinese: https://stanislau-malchanau.github.io/breakup/zh-hans/
+- Traditional Chinese: https://stanislau-malchanau.github.io/breakup/zh-hant/
+- Hindi: https://stanislau-malchanau.github.io/breakup/hi/
+- Bengali: https://stanislau-malchanau.github.io/breakup/bn/
+- Arabic: https://stanislau-malchanau.github.io/breakup/ar/
+- Urdu: https://stanislau-malchanau.github.io/breakup/ur/

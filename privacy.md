@@ -30,7 +30,7 @@ The App stores the following on your device:
 
 The App never asks for your name or for the name of the person you do not want to write to.
 
-If you turn on "Pecked for good" in the App, the text of each new message is erased two minutes after you
+If you turn on "Peck texts away for good" in the App, the text of each new message is erased two minutes after you
 give it to the hen; only the time and the length stay.
 
 Such records can be sensitive. We do not run servers that receive them, we have no access to them, and
@@ -157,7 +157,7 @@ Everything a person enters stays on their device and in their own iCloud.
 ## 13. Data retention and deletion
 
 Data stays as long as you keep it. You can erase the text of a message or delete a contact at any time, have texts erased by
-themselves ("Pecked for good"), and delete everything with "Erase everything" in Settings, which removes the
+themselves ("Peck texts away for good"), and delete everything with "Erase everything" in Settings, which removes the
 records from this iPhone and from your iCloud. Deleting the App removes its data from the iPhone; the copy in
 iCloud can be deleted in iOS Settings > [your name] > iCloud > Storage. Because we hold no copy, there is nothing
 further for us to delete. Usage signals are anonymous and cannot be matched to you, and our relay server keeps no
