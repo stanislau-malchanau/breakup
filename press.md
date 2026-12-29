@@ -21,7 +21,7 @@ count is free, the rest opens with a subscription.**
 - Devices: iPhone with iOS 26 or later, including iPhone Duo
 - Languages: English, German, French, Spanish, Portuguese, Russian, Japanese, Korean, Simplified and Traditional Chinese, Hindi,
   Bengali, Arabic, Urdu
-- Store names: No Contact: Die Kontaktsperre (Germany), No Contact: Rupture Et Chagrin (France), Contacto Cero: Superar Ruptura (Spain),
+- Store names: No Contact: Die Kontaktsperre (Germany), No Contact: Rupture Et Chagrin (France), Contacto Cero Y Ruptura (Spain),
   No Contact: Ruptura Y Desamor (Mexico), Contato Zero: Superar Término (Brazil), No Contact: 失恋の連絡断ち記録 (Japan),
   No Contact: 이별극복 카운터 (Korea), No Contact: 失戀斷聯計數 (Taiwan), No Contact: Не Пиши Бывшим (Russian)
 

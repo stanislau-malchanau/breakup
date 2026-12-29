@@ -1,15 +1,15 @@
 ---
-title: "No Contact: Breakup Reset"
+title: "No Contact: Rupture Et Chagrin"
 description: "Pour le moment où tu veux écrire à ton ex : écris ici, touche la flèche, et une poule assise sur le bouton Envoyer prend le message. Jours sans contact, un plan pour les heures difficiles, sans IA, sans compte."
 lang: fr
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
-# No Contact: Breakup Reset
+# No Contact: Rupture Et Chagrin
 
 *Ceci est une traduction. En cas de divergence avec la [version anglaise](../), la version anglaise prévaut.*
 
-**No Contact: Breakup Reset (« No Contact » sur ton écran d’accueil) est une app pour celles et ceux qui ont décidé de ne plus écrire à leur ex : le message que tu veux envoyer, tu l’écris ici, tu touches la flèche, et une poule assise sur le bouton Envoyer le prend. Elle le garde deux minutes, demande ce que tu attendais d’une réponse, puis le cache. L’app compte les jours sans contact, montre semaine après semaine quand l’envie arrive, et ne repart de zéro que si tu le décides. Rien n’est jamais envoyé : l’app n’a ni fonction d’envoi, ni compte, ni chat avec une IA. Elle fonctionne hors ligne, et tes notes peuvent être verrouillées avec Face ID. Conçue pour l’iPhone, y compris l’iPhone Duo. Le téléchargement est gratuit, le compteur de jours aussi, le reste s’ouvre avec un abonnement.**
+**No Contact: Rupture Et Chagrin (« No Contact » sur ton écran d’accueil) est une app pour celles et ceux qui ont décidé de ne plus écrire à leur ex : le message que tu veux envoyer, tu l’écris ici, tu touches la flèche, et une poule assise sur le bouton Envoyer le prend. Elle le garde deux minutes, demande ce que tu attendais d’une réponse, puis le cache. L’app compte les jours sans contact, montre semaine après semaine quand l’envie arrive, et ne repart de zéro que si tu le décides. Rien n’est jamais envoyé : l’app n’a ni fonction d’envoi, ni compte, ni chat avec une IA. Elle fonctionne hors ligne, et tes notes peuvent être verrouillées avec Face ID. Conçue pour l’iPhone, y compris l’iPhone Duo. Le téléchargement est gratuit, le compteur de jours aussi, le reste s’ouvre avec un abonnement.**
 
 L’app est en préparation pour l’App Store.
 
@@ -71,8 +71,8 @@ Une question, un problème, un débit par erreur ou des mots qui blessent ? Écr
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "No Contact: Breakup Reset",
-  "alternateName": "No Contact",
+  "name": "No Contact: Rupture Et Chagrin",
+  "alternateName": ["No Contact", "No Contact: Breakup Reset"],
   "description": "Pour le moment où tu veux écrire à ton ex : écris ici, touche la flèche, et une poule assise sur le bouton Envoyer prend le message. Jours sans contact, un plan pour les heures difficiles, sans IA, sans compte.",
   "url": "https://stanislau-malchanau.github.io/breakup/fr/",
   "operatingSystem": "iOS 26",

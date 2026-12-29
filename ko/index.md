@@ -1,15 +1,15 @@
 ---
-title: "No Contact: Breakup Reset"
+title: "No Contact: 이별극복 카운터"
 description: "전 애인에게 연락하고 싶은 순간을 위한 앱. 여기에 쓰고 화살표를 누르면 보내기 버튼에 앉은 암탉이 메시지를 가져가요. 연락하지 않은 날 수, 힘든 시간을 위한 계획, AI 채팅 없음, 계정 없음."
 lang: ko
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
-# No Contact: Breakup Reset
+# No Contact: 이별극복 카운터
 
 *이 문서는 번역본입니다. [영어판](../)과 내용이 다르면 영어판이 우선합니다.*
 
-**No Contact: Breakup Reset(홈 화면에서는 ‘No Contact’)은 전 애인에게 연락하지 않기로 한 사람을 위한 앱이에요. 보내고 싶은 메시지를 여기에 쓰고 화살표를 누르면 보내기 버튼에 앉은 암탉이 가져가요. 암탉은 2분 동안 메시지를 물고 있다가, 답장에서 무엇을 바랐는지 묻고, 숨겨 둬요. 앱은 연락하지 않은 날을 세고, 언제 연락하고 싶어지는지 주마다 보여 주고, 내가 정할 때만 다시 세기 시작해요. 아무것도 전송되지 않아요. 앱에는 보내기 기능도, 계정도, AI 채팅도 없어요. 오프라인에서도 되고, 기록은 Face ID로 잠글 수 있어요. iPhone을 위해 만들었고 iPhone Duo도 지원해요. 다운로드와 날 수 세기는 무료이고, 나머지는 구독으로 열려요.**
+**No Contact: 이별극복 카운터(홈 화면에서는 ‘No Contact’)은 전 애인에게 연락하지 않기로 한 사람을 위한 앱이에요. 보내고 싶은 메시지를 여기에 쓰고 화살표를 누르면 보내기 버튼에 앉은 암탉이 가져가요. 암탉은 2분 동안 메시지를 물고 있다가, 답장에서 무엇을 바랐는지 묻고, 숨겨 둬요. 앱은 연락하지 않은 날을 세고, 언제 연락하고 싶어지는지 주마다 보여 주고, 내가 정할 때만 다시 세기 시작해요. 아무것도 전송되지 않아요. 앱에는 보내기 기능도, 계정도, AI 채팅도 없어요. 오프라인에서도 되고, 기록은 Face ID로 잠글 수 있어요. iPhone을 위해 만들었고 iPhone Duo도 지원해요. 다운로드와 날 수 세기는 무료이고, 나머지는 구독으로 열려요.**
 
 App Store 출시를 준비하고 있어요.
 
@@ -71,8 +71,8 @@ App Store 출시를 준비하고 있어요.
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "No Contact: Breakup Reset",
-  "alternateName": "No Contact",
+  "name": "No Contact: 이별극복 카운터",
+  "alternateName": ["No Contact", "No Contact: Breakup Reset"],
   "description": "전 애인에게 연락하고 싶은 순간을 위한 앱. 여기에 쓰고 화살표를 누르면 보내기 버튼에 앉은 암탉이 메시지를 가져가요. 연락하지 않은 날 수, 힘든 시간을 위한 계획, AI 채팅 없음, 계정 없음.",
   "url": "https://stanislau-malchanau.github.io/breakup/ko/",
   "operatingSystem": "iOS 26",

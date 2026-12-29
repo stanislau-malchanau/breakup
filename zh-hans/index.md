@@ -1,15 +1,15 @@
 ---
-title: "No Contact: Breakup Reset"
+title: "No Contact: 失恋分手断联"
 description: "想给前任发消息的那一刻用的 App：写在这里，点一下箭头，坐在“发送”按钮上的母鸡就把消息收走。断联天数、难熬时刻的计划，没有 AI 聊天，不用注册账号。"
 lang: zh-Hans
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
-# No Contact: Breakup Reset
+# No Contact: 失恋分手断联
 
 *本页为译文。如译文与[英文版](../)不一致，以英文版为准。*
 
-**No Contact: Breakup Reset（主屏幕上叫“No Contact”）是给决定不再联系前任的人用的 App：想发的那条消息，写在这里，点一下箭头，坐在“发送”按钮上的母鸡就把它收走。她叼着消息两分钟，问你希望从回复里得到什么，然后把它藏起来。App 会数断联的天数，按周显示什么时候最想联系，只有你自己决定时才重新开始数。什么都不会发出去：App 没有发送功能，没有账号，也没有 AI 聊天。离线可用，记录可以用面容 ID 锁住。为 iPhone 设计，也支持 iPhone Duo。下载免费，数天数免费，其余功能需要订阅。**
+**No Contact: 失恋分手断联（主屏幕上叫“No Contact”）是给决定不再联系前任的人用的 App：想发的那条消息，写在这里，点一下箭头，坐在“发送”按钮上的母鸡就把它收走。她叼着消息两分钟，问你希望从回复里得到什么，然后把它藏起来。App 会数断联的天数，按周显示什么时候最想联系，只有你自己决定时才重新开始数。什么都不会发出去：App 没有发送功能，没有账号，也没有 AI 聊天。离线可用，记录可以用面容 ID 锁住。为 iPhone 设计，也支持 iPhone Duo。下载免费，数天数免费，其余功能需要订阅。**
 
 App 正在准备上架 App Store。
 
@@ -71,8 +71,8 @@ App 正在准备上架 App Store。
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "No Contact: Breakup Reset",
-  "alternateName": "No Contact",
+  "name": "No Contact: 失恋分手断联",
+  "alternateName": ["No Contact", "No Contact: Breakup Reset"],
   "description": "想给前任发消息的那一刻用的 App：写在这里，点一下箭头，坐在“发送”按钮上的母鸡就把消息收走。断联天数、难熬时刻的计划，没有 AI 聊天，不用注册账号。",
   "url": "https://stanislau-malchanau.github.io/breakup/zh-hans/",
   "operatingSystem": "iOS 26",

@@ -1,15 +1,15 @@
 ---
-title: "No Contact: Breakup Reset"
+title: "Contato Zero: Superar Término"
 description: "Para o momento em que você quer escrever para o seu ex: escreva aqui, toque na seta, e uma galinha sentada no botão Enviar fica com a mensagem. Dias sem contato, um plano para a hora difícil, sem chat de IA, sem conta."
 lang: pt
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
-# No Contact: Breakup Reset
+# Contato Zero: Superar Término
 
 *Esta é uma tradução. Se ela divergir da [versão em inglês](../), prevalece a versão em inglês.*
 
-**No Contact: Breakup Reset (na sua Tela de Início, “No Contact”) é um app para quem decidiu não escrever para o ex: a mensagem que você quer enviar, você escreve aqui, toca na seta, e uma galinha sentada no botão Enviar fica com ela. Ela segura a mensagem por dois minutos, pergunta o que você esperava de uma resposta e a esconde. O app conta os dias sem contato, mostra semana a semana quando a vontade vem e só recomeça a contagem se você quiser. Nada é enviado, nunca: o app não tem função de envio, nem conta, nem chat de IA. Funciona sem internet, e suas anotações podem ser bloqueadas com o Face ID. Feito para o iPhone, incluindo o iPhone Duo. Baixar é grátis, contar os dias também, e o resto abre com uma assinatura.**
+**Contato Zero: Superar Término (na sua Tela de Início, “No Contact”) é um app para quem decidiu não escrever para o ex: a mensagem que você quer enviar, você escreve aqui, toca na seta, e uma galinha sentada no botão Enviar fica com ela. Ela segura a mensagem por dois minutos, pergunta o que você esperava de uma resposta e a esconde. O app conta os dias sem contato, mostra semana a semana quando a vontade vem e só recomeça a contagem se você quiser. Nada é enviado, nunca: o app não tem função de envio, nem conta, nem chat de IA. Funciona sem internet, e suas anotações podem ser bloqueadas com o Face ID. Feito para o iPhone, incluindo o iPhone Duo. Baixar é grátis, contar os dias também, e o resto abre com uma assinatura.**
 
 O app está sendo preparado para a App Store.
 
@@ -71,8 +71,8 @@ Uma dúvida, um problema, uma cobrança errada ou palavras que machucaram? Escre
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "No Contact: Breakup Reset",
-  "alternateName": "No Contact",
+  "name": "Contato Zero: Superar Término",
+  "alternateName": ["No Contact", "No Contact: Breakup Reset"],
   "description": "Para o momento em que você quer escrever para o seu ex: escreva aqui, toque na seta, e uma galinha sentada no botão Enviar fica com a mensagem. Dias sem contato, um plano para a hora difícil, sem chat de IA, sem conta.",
   "url": "https://stanislau-malchanau.github.io/breakup/pt/",
   "operatingSystem": "iOS 26",

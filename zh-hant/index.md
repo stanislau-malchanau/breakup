@@ -1,15 +1,15 @@
 ---
-title: "No Contact: Breakup Reset"
+title: "No Contact: 失戀斷聯計數"
 description: "想傳訊息給前任的那一刻用的 App：寫在這裡，點一下箭頭，坐在「傳送」按鈕上的母雞就把訊息收走。斷聯天數、難熬時刻的計畫，沒有 AI 聊天，不用註冊帳號。"
 lang: zh-Hant
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
-# No Contact: Breakup Reset
+# No Contact: 失戀斷聯計數
 
 *本頁為翻譯。如與[英文版](../)有出入，以英文版為準。*
 
-**No Contact: Breakup Reset（主畫面上叫「No Contact」）是給決定不再聯絡前任的人用的 App：想傳的那則訊息，寫在這裡，點一下箭頭，坐在「傳送」按鈕上的母雞就把它收走。她叼著訊息兩分鐘，問你希望從回覆裡得到什麼，然後把它藏起來。App 會數斷聯的天數，按週顯示什麼時候最想聯絡，只有你自己決定時才重新開始數。什麼都不會傳出去：App 沒有傳送功能，沒有帳號，也沒有 AI 聊天。離線可用，紀錄可以用 Face ID 鎖住。為 iPhone 設計，也支援 iPhone Duo。下載免費，數天數免費，其餘功能需要訂閱。**
+**No Contact: 失戀斷聯計數（主畫面上叫「No Contact」）是給決定不再聯絡前任的人用的 App：想傳的那則訊息，寫在這裡，點一下箭頭，坐在「傳送」按鈕上的母雞就把它收走。她叼著訊息兩分鐘，問你希望從回覆裡得到什麼，然後把它藏起來。App 會數斷聯的天數，按週顯示什麼時候最想聯絡，只有你自己決定時才重新開始數。什麼都不會傳出去：App 沒有傳送功能，沒有帳號，也沒有 AI 聊天。離線可用，紀錄可以用 Face ID 鎖住。為 iPhone 設計，也支援 iPhone Duo。下載免費，數天數免費，其餘功能需要訂閱。**
 
 App 正在準備於 App Store 上架。
 
@@ -71,8 +71,8 @@ App 正在準備於 App Store 上架。
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "No Contact: Breakup Reset",
-  "alternateName": "No Contact",
+  "name": "No Contact: 失戀斷聯計數",
+  "alternateName": ["No Contact", "No Contact: Breakup Reset"],
   "description": "想傳訊息給前任的那一刻用的 App：寫在這裡，點一下箭頭，坐在「傳送」按鈕上的母雞就把訊息收走。斷聯天數、難熬時刻的計畫，沒有 AI 聊天，不用註冊帳號。",
   "url": "https://stanislau-malchanau.github.io/breakup/zh-hant/",
   "operatingSystem": "iOS 26",
