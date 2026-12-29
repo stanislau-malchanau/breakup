@@ -1,15 +1,15 @@
 ---
-title: "No Contact: Breakup Reset"
+title: "No Contact: Die Kontaktsperre"
 description: "Für den Moment, in dem du deinem oder deiner Ex schreiben willst: Schreib es hier, tippe auf den Pfeil, und eine Henne, die auf der Senden-Taste sitzt, nimmt es. Tage ohne Kontakt, ein Plan für schwere Stunden, kein KI-Chat, kein Konto."
 lang: de
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
-# No Contact: Breakup Reset
+# No Contact: Die Kontaktsperre
 
 *Dies ist eine Übersetzung. Weicht sie von der [englischen Fassung](../) ab, ist die englische Fassung maßgeblich.*
 
-**No Contact: Breakup Reset (auf deinem Home-Bildschirm „No Contact“) ist eine App für alle, die sich nach einer Trennung für die Kontaktsperre entschieden haben: Die Nachricht, die du schicken willst, schreibst du hier, tippst auf den Pfeil, und eine Henne, die auf der Senden-Taste sitzt, nimmt sie. Sie hält sie zwei Minuten, fragt, was du dir von einer Antwort erhofft hast, und versteckt sie. Die App zählt die Tage ohne Kontakt, zeigt Woche für Woche, wann der Drang kommt, und beginnt nur dann neu zu zählen, wenn du es sagst. Es wird nie etwas verschickt: Die App hat keine Sendefunktion, kein Konto und keinen KI-Chat. Sie funktioniert offline, und deine Notizen lassen sich mit Face ID sperren. Gemacht für das iPhone, auch für das iPhone Duo. Der Download ist kostenlos, das Zählen der Tage auch, alles andere öffnet ein Abo.**
+**No Contact: Die Kontaktsperre (auf deinem Home-Bildschirm „No Contact“) ist eine App für alle, die sich nach einer Trennung für die Kontaktsperre entschieden haben: Die Nachricht, die du schicken willst, schreibst du hier, tippst auf den Pfeil, und eine Henne, die auf der Senden-Taste sitzt, nimmt sie. Sie hält sie zwei Minuten, fragt, was du dir von einer Antwort erhofft hast, und versteckt sie. Die App zählt die Tage ohne Kontakt, zeigt Woche für Woche, wann der Drang kommt, und beginnt nur dann neu zu zählen, wenn du es sagst. Es wird nie etwas verschickt: Die App hat keine Sendefunktion, kein Konto und keinen KI-Chat. Sie funktioniert offline, und deine Notizen lassen sich mit Face ID sperren. Gemacht für das iPhone, auch für das iPhone Duo. Der Download ist kostenlos, das Zählen der Tage auch, alles andere öffnet ein Abo.**
 
 Die App wird gerade für den App Store vorbereitet.
 
@@ -71,8 +71,8 @@ Eine Frage, ein Problem, eine falsche Abbuchung oder Worte, die wehtun? Schreib 
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "No Contact: Breakup Reset",
-  "alternateName": "No Contact",
+  "name": "No Contact: Die Kontaktsperre",
+  "alternateName": ["No Contact", "No Contact: Breakup Reset"],
   "description": "Für den Moment, in dem du deinem oder deiner Ex schreiben willst: Schreib es hier, tippe auf den Pfeil, und eine Henne, die auf der Senden-Taste sitzt, nimmt es. Tage ohne Kontakt, ein Plan für schwere Stunden, kein KI-Chat, kein Konto.",
   "url": "https://stanislau-malchanau.github.io/breakup/de/",
   "operatingSystem": "iOS 26",

@@ -1,15 +1,15 @@
 ---
-title: "No Contact: Breakup Reset"
+title: "Contacto Cero: Superar Ruptura"
 description: "Para el momento en que quieres escribirle a tu ex: escríbelo aquí, toca la flecha y se lo queda una gallina sentada en el botón Enviar. Días sin contacto, un plan para las horas difíciles, sin chat de IA, sin cuenta."
 lang: es
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
-# No Contact: Breakup Reset
+# Contacto Cero: Superar Ruptura
 
 *Esta es una traducción. Si difiere de la [versión en inglés](../), prevalece la versión en inglés.*
 
-**No Contact: Breakup Reset (en tu pantalla de inicio, «No Contact») es una app para quienes decidieron no escribirle a su ex: el mensaje que quieres enviar lo escribes aquí, tocas la flecha y se lo queda una gallina sentada en el botón Enviar. Lo sostiene dos minutos, pregunta qué esperabas de una respuesta y lo esconde. La app cuenta los días de contacto cero, muestra semana a semana cuándo llegan las ganas y solo vuelve a empezar si tú lo decides. Nunca se envía nada: la app no tiene función de envío, ni cuenta, ni chat de IA. Funciona sin conexión y tus notas se pueden bloquear con Face ID. Hecha para el iPhone, incluido el iPhone Duo. La descarga es gratis, contar los días también, y el resto se abre con una suscripción.**
+**Contacto Cero: Superar Ruptura (en tu pantalla de inicio, «No Contact») es una app para quienes decidieron no escribirle a su ex: el mensaje que quieres enviar lo escribes aquí, tocas la flecha y se lo queda una gallina sentada en el botón Enviar. Lo sostiene dos minutos, pregunta qué esperabas de una respuesta y lo esconde. La app cuenta los días de contacto cero, muestra semana a semana cuándo llegan las ganas y solo vuelve a empezar si tú lo decides. Nunca se envía nada: la app no tiene función de envío, ni cuenta, ni chat de IA. Funciona sin conexión y tus notas se pueden bloquear con Face ID. Hecha para el iPhone, incluido el iPhone Duo. La descarga es gratis, contar los días también, y el resto se abre con una suscripción.**
 
 La app se está preparando para el App Store.
 
@@ -71,8 +71,8 @@ Para quienes toman distancia después de una ruptura y siguen abriendo el chat; 
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "No Contact: Breakup Reset",
-  "alternateName": "No Contact",
+  "name": "Contacto Cero: Superar Ruptura",
+  "alternateName": ["No Contact", "No Contact: Breakup Reset"],
   "description": "Para el momento en que quieres escribirle a tu ex: escríbelo aquí, toca la flecha y se lo queda una gallina sentada en el botón Enviar. Días sin contacto, un plan para las horas difíciles, sin chat de IA, sin cuenta.",
   "url": "https://stanislau-malchanau.github.io/breakup/es/",
   "operatingSystem": "iOS 26",
