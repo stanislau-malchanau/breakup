@@ -46,11 +46,22 @@ count is free, the rest opens with a subscription.**
 
 ## Icon, screenshots, video
 
+<p>
+<a href="press/en-01.jpg"><img src="press/en-01.jpg" alt="The hen on the Send button takes a message" width="150" height="325" loading="lazy"></a>
+<a href="press/en-02.jpg"><img src="press/en-02.jpg" alt="30 days without contact and a chart of urges" width="150" height="325" loading="lazy"></a>
+<a href="press/en-03.jpg"><img src="press/en-03.jpg" alt="The question after a message: what did you really want" width="150" height="325" loading="lazy"></a>
+<a href="press/en-04.jpg"><img src="press/en-04.jpg" alt="A slip does not reset the count" width="150" height="325" loading="lazy"></a>
+<a href="press/en-05.jpg"><img src="press/en-05.jpg" alt="No account, no ads, no AI" width="150" height="325" loading="lazy"></a>
+<a href="press/en-06.jpg"><img src="press/en-06.jpg" alt="A plan for the hard hour" width="150" height="325" loading="lazy"></a>
+<a href="press/en-07.jpg"><img src="press/en-07.jpg" alt="Yelling at the hen, measured in decibels" width="150" height="325" loading="lazy"></a>
+</p>
+
+<p><a href="press/wide.jpg"><img src="press/wide.jpg" alt="The hen at the bottom of the sea by a toaster with fish" width="640" height="274" style="height:auto" loading="lazy"></a></p>
+
 - [App icon, 1024 px](press/icon.png)
-- Screenshots (English, 1284 x 2778): [1](press/en-01.jpg), [2](press/en-02.jpg), [3](press/en-03.jpg), [4](press/en-04.jpg),
-  [5](press/en-05.jpg), [6](press/en-06.jpg), [7](press/en-07.jpg)
+- Screenshots in English, 1284 x 2778: tap one above for the full size
 - [A wide picture without words, 1920 px](press/wide.jpg)
-- App preview video (English): on the App Store page
+- App preview video in English, 26 seconds: on the App Store page from the day of the release
 
 Free to use in articles about the app.
 
