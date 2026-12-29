@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # No Contact: Breakup Reset Privacy Policy
 
-Effective date: 2026-12-28
+Effective date: 2026-12-29
 
 This policy explains how No Contact: Breakup Reset (shown as "No Contact" on your Home Screen, the
 "App"), made by Stanislau Malchanau ("we", "us"), handles your information. Short version: **nothing
@@ -119,11 +119,13 @@ not identify you.
 
 ## 8. Game Center
 
-If you are signed in to Game Center, achievements for days without contact are reported to Apple's Game Center
-under your Game Center account and handled under Apple's Privacy Policy
+The App counts achievements for days without contact and for days with the App. They stay in the App until you turn on
+"Show in Game Center". From then on, if you are signed in to Game Center, the achievements you have reached are reported
+to Apple's Game Center under your Game Center account and handled under Apple's Privacy Policy
 (https://www.apple.com/legal/privacy/). An achievement says only that a milestone was reached. Friends you share
 Game Center with may see that you play the App and what you have reached; you control this in iOS Settings >
-Game Center. We do not receive your Game Center identity.
+Game Center. When you turn the switch off or choose "Erase everything", the App asks Game Center to remove them.
+We do not receive your Game Center identity.
 
 ## 9. Face ID, contacts and the files you send
 
@@ -162,6 +164,9 @@ records from this iPhone and from your iCloud. Deleting the App removes its data
 iCloud can be deleted in iOS Settings > [your name] > iCloud > Storage. Because we hold no copy, there is nothing
 further for us to delete. Usage signals are anonymous and cannot be matched to you, and our relay server keeps no
 Live Activity token after it ends, so there is no personal record of either to look up or delete.
+
+So that a deleted record does not come back from your other iPhone, an empty mark stays in its place in the App and in your
+iCloud: a random number and the time it was deleted, nothing of what it said.
 
 Neither deleting your records nor deleting the App cancels a subscription. You cancel it in iOS Settings > [your
 name] > Subscriptions.

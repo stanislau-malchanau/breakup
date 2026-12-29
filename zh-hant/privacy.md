@@ -7,7 +7,7 @@ lang: zh-Hant
 
 *本頁為翻譯。如與[英文版](../privacy)有出入，以英文版為準。*
 
-生效日期：2026-12-28
+生效日期：2026-12-29
 
 本政策說明由 Stanislau Malchanau（「我們」）開發的 No Contact: Breakup Reset（主畫面上叫「No Contact」，以下稱「本 App」）如何處理你的資訊。簡單說：**你在本 App 裡寫的任何內容都不會傳給你的前任、我們或其他任何人。本 App 沒有傳送功能，也沒有帳號。你的訊息、備註和日期留在你的 iPhone 上；如果你使用 iCloud，還會儲存在你自己的私人 iCloud 裡，我們看不到。只有在你按住或打開麥克風按鈕時才會使用麥克風，聲音從不錄製。**
 
@@ -70,7 +70,7 @@ lang: zh-Hant
 
 ## 8. Game Center
 
-如果你已登入 Game Center，斷聯天數的成就會以你的 Game Center 帳號回報給 Apple 的 Game Center，並依照 Apple 的隱私權政策（https://www.apple.com/legal/privacy/）處理。成就只說明達到了某個里程碑。與你分享 Game Center 的朋友可能會看到你在使用本 App 以及你取得的成就；你可以在 iOS「設定」> Game Center 中控制。我們不會收到你的 Game Center 身分資訊。
+本 App 會依斷聯天數和使用本 App 的天數計算成就。在你開啟「在 Game Center 顯示」之前，它們只留在本 App 裡。開啟之後，如果你已登入 Game Center，已達成的成就會以你的 Game Center 帳號回報給 Apple 的 Game Center，並依照 Apple 的隱私權政策（https://www.apple.com/legal/privacy/）處理。成就只說明達到了某個里程碑。與你分享 Game Center 的朋友可能會看到你在使用本 App 以及你取得的成就；你可以在 iOS「設定」> Game Center 中控制。關閉該開關或選擇「全部清除」後，本 App 會請求 Game Center 移除這些成就。我們不會收到你的 Game Center 身分資訊。
 
 ## 9. Face ID、聯絡資訊和你傳送的檔案
 
@@ -94,6 +94,8 @@ lang: zh-Hant
 ## 13. 資料保留和刪除
 
 只要你保留，資料就一直在。你可以隨時清除一則訊息的文字或刪除一次聯絡，可以讓文字自動清除（「徹底啄掉」），也可以用「設定」裡的「全部清除」刪除一切，這會從這部 iPhone 和你的 iCloud 中移除紀錄。刪除本 App 會移除 iPhone 上的資料；iCloud 中的副本可以在 iOS「設定」>［你的姓名］> iCloud >「儲存空間」中刪除。我們沒有任何副本，因此沒有別的可刪。使用訊號是匿名的，無法與你對應；我們的轉送伺服器在即時動態結束後也不保留其代碼，因此這兩者都沒有可供查詢或刪除的個人紀錄。
+
+為了不讓已刪除的紀錄從你的另一部 iPhone 上回來，本 App 和你的 iCloud 會在原處留下一個空標記：只有一個隨機編號和刪除時間，沒有任何內容。
 
 刪除紀錄或刪除本 App 都不會取消訂閱。請在 iOS「設定」>［你的姓名］>「訂閱項目」中取消。
 

@@ -7,7 +7,7 @@ lang: de
 
 *Dies ist eine Übersetzung. Weicht sie von der [englischen Fassung](../privacy) ab, ist die englische Fassung maßgeblich.*
 
-Gültig ab: 2026-12-28
+Gültig ab: 2026-12-29
 
 Diese Erklärung beschreibt, wie No Contact: Breakup Reset (auf deinem Home-Bildschirm „No Contact“, die „App“), entwickelt von Stanislau Malchanau („wir“, „uns“), mit deinen Informationen umgeht. Kurz gesagt: **Nichts, was du in der App schreibst, wird an deinen oder deine Ex, an uns oder an sonst jemanden geschickt. Die App hat keine Sendefunktion und kein Konto. Deine Nachrichten, Notizen und Daten bleiben auf deinem iPhone und, falls du iCloud nutzt, in deiner eigenen privaten iCloud, wo wir sie nicht sehen können. Das Mikrofon wird nur benutzt, solange du seine Taste hältst oder eingeschaltet hast, und der Ton wird nie aufgenommen.**
 
@@ -70,7 +70,7 @@ Unabhängig davon: Teilst du in den iOS-Einstellungen > „Datenschutz & Sicherh
 
 ## 8. Game Center
 
-Bist du bei Game Center angemeldet, werden Erfolge für Tage ohne Kontakt unter deinem Game Center-Account an Game Center von Apple gemeldet und nach der Datenschutzrichtlinie von Apple behandelt (https://www.apple.com/legal/privacy/). Ein Erfolg sagt nur, dass ein Meilenstein erreicht wurde. Freunde, mit denen du Game Center teilst, können sehen, dass du die App benutzt und was du erreicht hast; das steuerst du in den iOS-Einstellungen > Game Center. Wir erhalten deine Game Center-Identität nicht.
+Die App zählt Erfolge für Tage ohne Kontakt und für Tage mit der App. Sie bleiben in der App, bis du „In Game Center zeigen“ einschaltest. Bist du dann bei Game Center angemeldet, werden die erreichten Erfolge unter deinem Game Center-Account an Game Center von Apple gemeldet und nach der Datenschutzrichtlinie von Apple behandelt (https://www.apple.com/legal/privacy/). Ein Erfolg sagt nur, dass ein Meilenstein erreicht wurde. Freunde, mit denen du Game Center teilst, können sehen, dass du die App benutzt und was du erreicht hast; das steuerst du in den iOS-Einstellungen > Game Center. Schaltest du den Schalter aus oder wählst du „Alles löschen“, bittet die App Game Center, sie zu entfernen. Wir erhalten deine Game Center-Identität nicht.
 
 ## 9. Face ID, Kontakte und Dateien, die du verschickst
 
@@ -94,6 +94,8 @@ Die App ist für Menschen ab 13 Jahren gemacht. Sie richtet sich nicht an Kinder
 ## 13. Aufbewahrung und Löschung
 
 Daten bleiben, solange du sie behältst. Du kannst jederzeit den Text einer Nachricht oder einen Kontakt löschen, Texte sich selbst löschen lassen („Texte für immer wegpicken“) und mit „Alles löschen“ in den Einstellungen alles entfernen, von diesem iPhone und aus deiner iCloud. Löschst du die App, verschwinden ihre Daten vom iPhone; die Kopie in iCloud lässt sich in den iOS-Einstellungen > [dein Name] > iCloud > „Speicher“ löschen. Da wir keine Kopie haben, gibt es für uns nichts weiter zu löschen. Nutzungssignale sind anonym und lassen sich dir nicht zuordnen, und unser Relay-Server behält kein Token einer Live-Aktivität nach ihrem Ende, daher gibt es auch dort keinen persönlichen Eintrag, den man suchen oder löschen könnte.
+
+Damit ein gelöschter Eintrag nicht von deinem anderen iPhone zurückkommt, bleibt an seiner Stelle in der App und in deiner iCloud eine leere Markierung: eine zufällige Nummer und der Zeitpunkt der Löschung, nichts vom Inhalt.
 
 Weder das Löschen deiner Aufzeichnungen noch das Löschen der App kündigt ein Abo. Du kündigst es in den iOS-Einstellungen > [dein Name] > „Abonnements“.
 

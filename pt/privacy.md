@@ -7,7 +7,7 @@ lang: pt
 
 *Esta é uma tradução. Se ela divergir da [versão em inglês](../privacy), prevalece a versão em inglês.*
 
-Em vigor desde: 2026-12-28
+Em vigor desde: 2026-12-29
 
 Esta política explica como o No Contact: Breakup Reset (na sua Tela de Início, “No Contact”; o “App”), criado por Stanislau Malchanau (“nós”), trata as suas informações. Em resumo: **nada do que você escreve no App é enviado ao seu ex, a nós ou a qualquer outra pessoa. O App não tem função de envio nem conta. Suas mensagens, notas e datas ficam no seu iPhone e, se você usa o iCloud, no seu próprio iCloud privado, onde não podemos vê-las. O microfone só é usado enquanto você segura ou liga o botão dele, e o som nunca é gravado.**
 
@@ -70,7 +70,7 @@ Um sinal nunca contém o texto ou o tamanho de uma mensagem, uma data, o seu nú
 
 ## 8. Game Center
 
-Se você estiver com sessão iniciada no Game Center, as conquistas por dias sem contato são informadas ao Game Center da Apple na sua conta do Game Center e tratadas conforme a política de privacidade da Apple (https://www.apple.com/legal/privacy/). Uma conquista diz apenas que um marco foi alcançado. Amigos com quem você compartilha o Game Center podem ver que você usa o App e o que alcançou; você controla isso em Ajustes do iOS > Game Center. Não recebemos a sua identidade do Game Center.
+O App conta conquistas por dias sem contato e por dias com o App. Elas ficam no App até você ativar “Mostrar no Game Center”. A partir daí, se você estiver com sessão iniciada no Game Center, as conquistas alcançadas são informadas ao Game Center da Apple na sua conta do Game Center e tratadas conforme a política de privacidade da Apple (https://www.apple.com/legal/privacy/). Uma conquista diz apenas que um marco foi alcançado. Amigos com quem você compartilha o Game Center podem ver que você usa o App e o que alcançou; você controla isso em Ajustes do iOS > Game Center. Se você desativar a opção ou escolher “Apagar tudo”, o App pede ao Game Center que as remova. Não recebemos a sua identidade do Game Center.
 
 ## 9. Face ID, contatos e arquivos que você envia
 
@@ -94,6 +94,8 @@ O App é feito para pessoas a partir de 13 anos. Ele não se destina a menores d
 ## 13. Retenção e exclusão de dados
 
 Os dados ficam enquanto você os mantiver. Você pode apagar o texto de uma mensagem ou excluir um contato a qualquer momento, deixar os textos se apagarem sozinhos (“Bicar de vez”) e excluir tudo com “Apagar tudo” nos ajustes, o que remove as anotações deste iPhone e do seu iCloud. Apagar o App remove os dados dele do iPhone; a cópia no iCloud pode ser excluída em Ajustes do iOS > [seu nome] > iCloud > Armazenamento. Como não temos nenhuma cópia, não resta nada para excluirmos. Os sinais de uso são anônimos e não podem ser ligados a você, e o nosso servidor não guarda nenhum token de Atividade ao Vivo depois que ela termina, então também não há ali registro pessoal para procurar ou excluir.
+
+Para que uma anotação excluída não volte do seu outro iPhone, fica no lugar dela uma marca vazia no App e no seu iCloud: um número aleatório e o momento da exclusão, nada do conteúdo.
 
 Nem excluir as suas anotações nem apagar o App cancela uma assinatura. Você a cancela em Ajustes do iOS > [seu nome] > Assinaturas.
 

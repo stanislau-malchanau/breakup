@@ -7,7 +7,7 @@ lang: fr
 
 *Ceci est une traduction. En cas de divergence avec la [version anglaise](../privacy), la version anglaise prévaut.*
 
-Date d’entrée en vigueur : 2026-12-28
+Date d’entrée en vigueur : 2026-12-29
 
 Cette politique explique comment No Contact: Breakup Reset (« No Contact » sur votre écran d’accueil, l’« App »), créée par Stanislau Malchanau (« nous »), traite vos informations. En bref : **rien de ce que vous écrivez dans l’App n’est envoyé à votre ex, à nous ni à personne d’autre. L’App n’a ni fonction d’envoi ni compte. Vos messages, notes et dates restent sur votre iPhone et, si vous utilisez iCloud, dans votre propre iCloud privé, où nous ne pouvons pas les voir. Le micro n’est utilisé que tant que vous maintenez ou activez son bouton, et le son n’est jamais enregistré.**
 
@@ -70,7 +70,7 @@ Par ailleurs, si vous choisissez de partager des données d’analyse avec les d
 
 ## 8. Game Center
 
-Si vous utilisez Game Center, les succès pour les jours sans contact sont transmis à Game Center d’Apple sous votre compte Game Center et traités selon la politique de confidentialité d’Apple (https://www.apple.com/legal/privacy/). Un succès dit seulement qu’une étape a été atteinte. Les amis avec qui vous partagez Game Center peuvent voir que vous utilisez l’App et ce que vous avez atteint ; cela se règle dans Réglages iOS > Game Center. Nous ne recevons pas votre identité Game Center.
+L’App compte des succès pour les jours sans contact et pour les jours avec l’App. Ils restent dans l’App tant que vous n’activez pas « Afficher dans Game Center ». Ensuite, si vous êtes connecté à Game Center, les succès obtenus sont transmis à Game Center d’Apple sous votre compte Game Center et traités selon la politique de confidentialité d’Apple (https://www.apple.com/legal/privacy/). Un succès dit seulement qu’une étape a été atteinte. Les amis avec qui vous partagez Game Center peuvent voir que vous utilisez l’App et ce que vous avez atteint ; cela se règle dans Réglages iOS > Game Center. Si vous désactivez l’option ou choisissez « Tout effacer », l’App demande à Game Center de les supprimer. Nous ne recevons pas votre identité Game Center.
 
 ## 9. Face ID, contacts et fichiers que vous envoyez
 
@@ -94,6 +94,8 @@ L’App est faite pour les personnes de 13 ans et plus. Elle ne s’adresse pas 
 ## 13. Conservation et suppression des données
 
 Les données restent aussi longtemps que vous les gardez. Vous pouvez à tout moment effacer le texte d’un message ou supprimer un contact, laisser les textes s’effacer seuls (« Picorer pour de bon ») et tout supprimer avec « Tout effacer » dans les réglages, ce qui retire les notes de cet iPhone et de votre iCloud. Supprimer l’App retire ses données de l’iPhone ; la copie dans iCloud peut être supprimée dans Réglages iOS > [votre nom] > iCloud > Stockage. Comme nous n’avons aucune copie, nous n’avons rien d’autre à supprimer. Les signaux d’utilisation sont anonymes et ne peuvent pas être reliés à vous, et notre serveur relais ne garde aucun jeton d’activité en direct après sa fin : il n’existe donc là non plus aucune donnée personnelle à rechercher ou à supprimer.
+
+Pour qu’une note supprimée ne revienne pas depuis votre autre iPhone, une marque vide reste à sa place dans l’App et dans votre iCloud : un numéro aléatoire et l’heure de la suppression, rien de son contenu.
 
 Ni la suppression de vos notes ni celle de l’App ne résilie un abonnement. Vous le résiliez dans Réglages iOS > [votre nom] > Abonnements.
 

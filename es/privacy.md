@@ -7,7 +7,7 @@ lang: es
 
 *Esta es una traducción. Si difiere de la [versión en inglés](../privacy), prevalece la versión en inglés.*
 
-Fecha de entrada en vigor: 2026-12-28
+Fecha de entrada en vigor: 2026-12-29
 
 Esta política explica cómo No Contact: Breakup Reset (en tu pantalla de inicio, «No Contact»; la «App»), creada por Stanislau Malchanau («nosotros»), trata tu información. En resumen: **nada de lo que escribes en la App se envía a tu ex, a nosotros ni a nadie más. La App no tiene función de envío ni cuenta. Tus mensajes, notas y fechas se quedan en tu iPhone y, si usas iCloud, en tu propio iCloud privado, donde no podemos verlos. El micrófono solo se usa mientras mantienes pulsado o activas su botón, y el sonido nunca se graba.**
 
@@ -70,7 +70,7 @@ Aparte, si eliges compartir análisis con los desarrolladores en Ajustes de iOS 
 
 ## 8. Game Center
 
-Si tienes la sesión iniciada en Game Center, los logros por días sin contacto se comunican a Game Center de Apple con tu cuenta de Game Center y se tratan según la política de privacidad de Apple (https://www.apple.com/legal/privacy/). Un logro solo dice que se alcanzó un hito. Los amigos con quienes compartes Game Center pueden ver que usas la App y lo que alcanzaste; lo controlas en Ajustes de iOS > Game Center. No recibimos tu identidad de Game Center.
+La App cuenta logros por días sin contacto y por días con la App. Se quedan en la App hasta que actives «Mostrar en Game Center». A partir de ahí, si tienes la sesión iniciada en Game Center, los logros conseguidos se comunican a Game Center de Apple con tu cuenta de Game Center y se tratan según la política de privacidad de Apple (https://www.apple.com/legal/privacy/). Un logro solo dice que se alcanzó un hito. Los amigos con quienes compartes Game Center pueden ver que usas la App y lo que alcanzaste; lo controlas en Ajustes de iOS > Game Center. Si desactivas la opción o eliges «Borrar todo», la App pide a Game Center que los elimine. No recibimos tu identidad de Game Center.
 
 ## 9. Face ID, contactos y archivos que envías
 
@@ -94,6 +94,8 @@ La App está hecha para personas de 13 años o más. No se dirige a menores de 1
 ## 13. Conservación y eliminación de datos
 
 Los datos permanecen mientras tú los conserves. Puedes borrar el texto de un mensaje o eliminar un contacto cuando quieras, dejar que los textos se borren solos («Picotear para siempre») y eliminarlo todo con «Borrar todo» en los ajustes, que quita las notas de este iPhone y de tu iCloud. Al borrar la App, sus datos desaparecen del iPhone; la copia en iCloud se puede eliminar en Ajustes de iOS > [tu nombre] > iCloud > Almacenamiento. Como no tenemos ninguna copia, no nos queda nada más que borrar. Las señales de uso son anónimas y no se pueden relacionar contigo, y nuestro servidor no guarda ningún token de una actividad en directo cuando termina, así que ahí tampoco hay datos personales que buscar o borrar.
+
+Para que una nota eliminada no vuelva desde tu otro iPhone, en su lugar queda una marca vacía en la App y en tu iCloud: un número aleatorio y el momento en que se eliminó, nada de su contenido.
 
 Ni borrar tus notas ni borrar la App cancela una suscripción. La cancelas en Ajustes de iOS > [tu nombre] > Suscripciones.
 
