@@ -1,7 +1,7 @@
 ---
 title: "No Contact: Breakup Reset"
 description: "For the moment you want to text your ex: write it here, tap the arrow, and a hen who sits on the Send button takes it. Days without contact, a plan for a hard hour, no AI chat, no account."
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # No Contact: Breakup Reset
@@ -49,6 +49,14 @@ People in no contact after a breakup who keep opening the chat; people who wrote
 
 **Is it therapy?** No. It is not therapy, medical advice or a crisis service. Settings has a page with a person of your own to call and a link to helplines in your country at [findahelpline.com](https://findahelpline.com). If you are in danger, call your local emergency number.
 
+## Short answers
+
+- [How to write a message to your ex without sending it](write-a-message-to-your-ex-without-sending-it)
+- [How to stop texting your ex at night](stop-texting-your-ex-at-night)
+- [I texted my ex: does no contact start over?](no-contact-after-a-slip)
+- [A no contact app without an AI chatbot](no-contact-app-without-ai-chatbot)
+- [A cute, funny no contact app: a hen on the Send button](cute-no-contact-app)
+
 ## Support
 
 A question, a problem, a wrong charge or words that hurt? Write to **7tam.official@gmail.com**. We answer every message, usually within two days.
@@ -60,7 +68,7 @@ A question, a problem, a wrong charge or words that hurt? Write to **7tam.offici
 - **The hen hears you, but no words appear?** iOS downloads the language model for speech once, over Wi-Fi. Until then she hears only how loud you are.
 - **New iPhone:** your records return from your private iCloud, with or without a subscription.
 
-[Compared with other apps](compare) · [Privacy Policy](privacy) · [Terms of Use](terms)
+[Compared with other apps](compare) · [Press kit](press) · [Privacy Policy](privacy) · [Terms of Use](terms)
 
 [Deutsch](de/) · [Français](fr/) · [Español](es/) · [Português](pt/) · [Русский](ru/) · [日本語](ja/) · [한국어](ko/) · [简体中文](zh-hans/) · [繁體中文](zh-hant/) · [हिन्दी](hi/) · [বাংলা](bn/) · [العربية](ar/) · [اردو](ur/)
 
